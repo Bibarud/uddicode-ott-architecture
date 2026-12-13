@@ -2,7 +2,8 @@
 
 Technical architecture and platform specification for **UddiCode OTT**, a production multi-screen white-label media player suite and self-hosted Go/PostgreSQL management portal built for telecom operators, hospitality integrators, regional ISPs, and OTT agencies.
 
-Live showcase and interactive package configurator: [uddicode-ott.pages.dev](https://uddicode-ott.pages.dev/)
+Live showcase, 64-second narrated walkthrough video, and interactive 3-year TCO calculator: [uddicode-ott.pages.dev](https://uddicode-ott.pages.dev/#demo)
+Interactive 3-year ownership savings calculator: [uddicode-ott.pages.dev/#tco](https://uddicode-ott.pages.dev/#tco)
 Direct licensing and OEM inquiries: `uddipanbarman242@gmail.com`
 
 > **Software scope notice:** UddiCode OTT ships strictly as empty white-label media player software. Zero channels, playlists, EPG feeds, or media streams are included or sold. Operators and end users connect their own licensed M3U playlists or Xtream Codes endpoints.
